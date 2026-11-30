@@ -1,11 +1,7 @@
-# Files in the repo root that wrangler must not upload as static assets
-# ("assets.directory" is "."). Only index.html and styles.css are the site.
-.git
-.wrangler
-.dev.vars*
-.env*
-node_modules
-.DS_Store
-.gitignore
-.assetsignore
-wrangler.jsonc
+# wrangler uploads "assets.directory" (".", the repo root) as public static
+# assets. Ignore everything, then allow only the files the site serves, so
+# local files such as .npmrc, .env or .dev.vars can never be uploaded.
+# If the site gains new assets (images, fonts), add a "!" line for each.
+*
+!index.html
+!styles.css

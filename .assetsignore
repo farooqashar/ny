@@ -1,0 +1,7 @@
+# wrangler uploads "assets.directory" (".", the repo root) as public static
+# assets. Ignore everything, then allow only the files the site serves, so
+# local files such as .npmrc, .env or .dev.vars can never be uploaded.
+# If the site gains new assets (images, fonts), add a "!" line for each.
+*
+!index.html
+!styles.css

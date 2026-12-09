@@ -6,6 +6,8 @@
 
 html {
     scroll-behavior: smooth;
+    /* keep nav-link targets clear of the sticky header (78px tall on desktop) */
+    scroll-padding-top: 78px;
 }
 
 body {
@@ -379,6 +381,16 @@ footer {
 
 /* Responsive Design */
 @media (max-width: 768px) {
+    /* the header wraps to three rows here (161px tall) */
+    html {
+        scroll-padding-top: 161px;
+    }
+
+    /* taller tap targets; vertical padding on inline links does not change the header height */
+    .nav-links a {
+        padding-top: 8px;
+    }
+
     nav .container {
         flex-direction: column;
         gap: 1rem;
